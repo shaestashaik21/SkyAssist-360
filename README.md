@@ -53,8 +53,7 @@ Watch the SkyAssist 360 project demonstration:
 
 ## Project Documentation
 
-[View SkyAssist 360 Final Project Documentation](SkyAssist_360_Final_Project_Documentation.docx)
-
+[View SkyAssist 360 Final Project Documentation](https://docs.google.com/document/d/1eh2-Q8eLYTdxTITU5sPxerrqAq0E8Yb0/edit?usp=sharing&ouid=109027204017749859198&rtpof=true&sd=true)
 ## Project Repository
 
 [SkyAssist 360 – GitHub Repository](https://github.com/shaestashaik21/SkyAssist-360)
